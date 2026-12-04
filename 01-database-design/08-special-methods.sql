@@ -20,7 +20,7 @@ ORDER BY salary ASC;
 -- ORDER BY clause is used to sort the result set in ascending order based on the salary column.
 
 SELECT *
-FROM employees
+FROM employees1
 ORDER BY salary DESC;
 -- ORDER BY clause is used to sort the result set in descending order based on the salary column.
 

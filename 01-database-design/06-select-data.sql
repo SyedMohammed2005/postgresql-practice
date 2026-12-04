@@ -26,3 +26,5 @@ FROM employees1
 WHERE employee_name ILIKE '____';
 -- This will match any name that is exactly 4 characters long.
 
+SELECT *
+FROM employees1;
