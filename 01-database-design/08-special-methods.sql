@@ -34,3 +34,7 @@ FROM employees1
 ORDER BY salary DESC
 LIMIT 3;
 -- LIMIT clause is used to specify the maximum number of rows to return in the result set. In this case, it will return the top 3 highest salaries from the employees table.
+
+SELECT DISTINCT employee_name
+FROM employees1;
+-- DISTINCT keyword is used to return only unique values in the result set. In this case, it will return a list of unique employee names from the employees table.
