@@ -16,3 +16,10 @@ SELECT * FROM employees1;
 DELETE FROM employees1
  WHERE employee_name = 'JohnS Doe';
 -- This command deletes the row from the employees1 table where the employee_name is 'John Doe'
+
+ALTER TABLE employees1
+ALTER COLUMN is_active SET DEFAULT TRUE;
+-- This command sets the default value of the column is_active in the employees1 table to TRUE for any new rows inserted into the table after this command is executed.
+ALTER TABLE employees1
+ALTER COLUMN is_active DROP DEFAULT;
+-- This command removes the default value for the column is_active in the employees table, meaning that any new rows inserted into the table will not have a default value for this column unless explicitly specified.
