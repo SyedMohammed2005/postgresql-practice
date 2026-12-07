@@ -7,3 +7,4 @@ ALTER TABLE staff
 RENAME TO employees1;
 -- This command renames the staff table back to employees1.
 SELECT * FROM employees1;
+
