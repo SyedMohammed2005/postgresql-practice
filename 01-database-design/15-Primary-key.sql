@@ -15,3 +15,14 @@ VALUES
 INSERT INTO students
 VALUES (NULL, 'Arjun');
 -- PRIMARY KEY constraint violation error will occur because student_id cannot be NULL.
+
+DROP TABLE students;
+
+CREATE TABLE students(
+    student_id INTEGER,
+    student_name VARCHAR(100) NOT NULL
+);
+
+ALTER TABLE students
+ADD PRIMARY KEY (student_id);
+-- PRIMARY KEY constraint is added to the student_id column after the table has been created.
